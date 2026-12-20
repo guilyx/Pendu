@@ -1,0 +1,111 @@
+Le Pendu : trouve le mot de 7 lettres.
+
+  +---+
+  |   |
+  |    
+  |     
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 6
+
+Lettre ?   Oui ! 'c' apparaît 1 fois.
+
+  +---+
+  |   |
+  |    
+  |     
+  |     
+  |
+=====
+
+  Mot : c _ _ _ _ _ _
+  Essais restants : 6   Lettres jouées : c
+
+Lettre ?   Tape une seule lettre (les accents comptent comme la lettre simple).
+
+Lettre ?   Tape une seule lettre (les accents comptent comme la lettre simple).
+
+Lettre ?   Oui ! 'h' apparaît 1 fois.
+
+  +---+
+  |   |
+  |    
+  |     
+  |     
+  |
+=====
+
+  Mot : c h _ _ _ _ _
+  Essais restants : 6   Lettres jouées : c h
+
+Lettre ?   'h' est déjà jouée.
+
+Lettre ?   Oui ! 'e' apparaît 2 fois.
+
+  +---+
+  |   |
+  |    
+  |     
+  |     
+  |
+=====
+
+  Mot : c h _ _ e _ e
+  Essais restants : 6   Lettres jouées : c h e
+
+Lettre ?   Non, pas de 'z'.
+
+  +---+
+  |   |
+  |   O
+  |     
+  |     
+  |
+=====
+
+  Mot : c h _ _ e _ e
+  Essais restants : 5   Lettres jouées : c h e z
+
+Lettre ?   Oui ! 'i' apparaît 1 fois.
+
+  +---+
+  |   |
+  |   O
+  |     
+  |     
+  |
+=====
+
+  Mot : c h i _ e _ e
+  Essais restants : 5   Lettres jouées : c h e z i
+
+Lettre ?   Oui ! 'm' apparaît 1 fois.
+
+  +---+
+  |   |
+  |   O
+  |     
+  |     
+  |
+=====
+
+  Mot : c h i m e _ e
+  Essais restants : 5   Lettres jouées : c h e z i m
+
+Lettre ?   Oui ! 'r' apparaît 1 fois.
+
+  +---+
+  |   |
+  |   O
+  |     
+  |     
+  |
+=====
+
+  Mot : c h i m e r e
+  Essais restants : 5   Lettres jouées : c h e z i m r
+
+Gagné en 7 coups ! Le mot était : chimere
