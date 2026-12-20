@@ -1,0 +1,92 @@
+Le Pendu : trouve le mot de 7 lettres.
+
+  +---+
+  |   |
+  |    
+  |     
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 6
+
+Lettre ?   Non, pas de 'x'.
+
+  +---+
+  |   |
+  |   O
+  |     
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 5   Lettres jouées : x
+
+Lettre ?   Non, pas de 'y'.
+
+  +---+
+  |   |
+  |   O
+  |   | 
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 4   Lettres jouées : x y
+
+Lettre ?   Non, pas de 'z'.
+
+  +---+
+  |   |
+  |   O
+  |  /| 
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 3   Lettres jouées : x y z
+
+Lettre ?   Non, pas de 'w'.
+
+  +---+
+  |   |
+  |   O
+  |  /|\
+  |     
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 2   Lettres jouées : x y z w
+
+Lettre ?   Non, pas de 'k'.
+
+  +---+
+  |   |
+  |   O
+  |  /|\
+  |  /  
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 1   Lettres jouées : x y z w k
+
+Lettre ?   Non, pas de 'q'.
+
+  +---+
+  |   |
+  |   O
+  |  /|\
+  |  / \
+  |
+=====
+
+  Mot : _ _ _ _ _ _ _
+  Essais restants : 0   Lettres jouées : x y z w k q
+
+Perdu ! Le mot était : chimere
